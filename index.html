@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn English With Parves</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+}
+
+header{
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:#fff;
+font-size:28px;
+font-weight:800;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:50px 20px;
+background:
+linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:800;
+margin-bottom:15px;
+}
+
+.hero h2{
+font-size:28px;
+margin-bottom:15px;
+color:#fbbf24;
+}
+
+.hero p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+font-weight:800;
+margin-bottom:50px;
+color:#1e3a8a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#1e3a8a;
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.about p{
+font-size:18px;
+line-height:1.9;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.stat{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat h2{
+font-size:42px;
+color:#2563eb;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.review h4{
+margin-top:15px;
+color:#1e3a8a;
+}
+
+.cta{
+background:linear-gradient(135deg,#1e3a8a,#2563eb);
+color:white;
+text-align:center;
+border-radius:30px;
+padding:70px 30px;
+}
+
+.cta h2{
+font-size:45px;
+margin-bottom:15px;
+}
+
+footer{
+background:#0f172a;
+padding:25px;
+text-align:center;
+color:white;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+color:white;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.title{
+font-size:30px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Learn English With Parves</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">Reviews</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Learn English With Parves</h1>
+
+<h2>Basic To Advanced Spoken English Course</h2>
+
+<p>
+ABC জানলেই কোর্সটি করতে পারবেন।
+বাংলা থেকে ইংরেজিতে সাবলীলভাবে কথা বলা শিখুন।
+</p>
+
+<a href="#" class="btn">Enroll Now</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Our Courses</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Basic English</h3>
+<p>Grammar, Vocabulary এবং Sentence Structure শিখুন।</p>
+</div>
+
+<div class="card">
+<h3>Spoken English</h3>
+<p>Daily Conversation ও Fluency উন্নত করুন।</p>
+</div>
+
+<div class="card">
+<h3>Advanced English</h3>
+<p>Professional Speaking ও Confidence Build করুন।</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Live Classes</h3>
+<p>Zoom Live Interactive Classes</p>
+</div>
+
+<div class="card">
+<h3>Speaking Practice</h3>
+<p>Regular Speaking Sessions</p>
+</div>
+
+<div class="card">
+<h3>Lifetime Support</h3>
+<p>Course Group Support</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">About Teacher</h2>
+
+<div class="about">
+
+<p>
+
+Learn English With Parves এর মাধ্যমে হাজারো শিক্ষার্থী Spoken English, Grammar, Vocabulary এবং Real-Life Communication শিখছে।
+
+সহজ নিয়মে, বাস্তব উদাহরণ দিয়ে এবং নিয়মিত প্র্যাকটিসের মাধ্যমে ইংরেজিতে আত্মবিশ্বাসী হওয়া সম্ভব।
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Our Achievement</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>5000+</h2>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Live Batches</p>
+</div>
+
+<div class="stat">
+<h2>95%</h2>
+<p>Success Rate</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Student Reviews</h2>
+
+<div class="cards">
+
+<div class="review">
+<p>
+"খুব সহজে ইংরেজি বলতে শিখেছি।"
+</p>
+<h4>– Student</h4>
+</div>
+
+<div class="review">
+<p>
+"Daily speaking practice আমাকে অনেক সাহায্য করেছে।"
+</p>
+<h4>– Student</h4>
+</div>
+
+<div class="review">
+<p>
+"Best spoken English course."
+</p>
+<h4>– Student</h4>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="cta">
+
+<h2>Admission Going On</h2>
+
+<p>
+Special Spoken English Batch
+</p>
+
+<a href="#" class="btn">
+Join Now
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Learn English With Parves | All Rights Reserved
+
+</footer>
+
+<a href="https://wa.me/8801XXXXXXXXX" class="whatsapp">
+☎
+</a>
+
+</body>
+</html>
